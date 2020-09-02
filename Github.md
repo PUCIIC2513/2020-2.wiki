@@ -1,6 +1,4 @@
-# Cápsula 01 - Gitflow 
-
-## Tema: git y Github
+## Tema: Github y Gitflow
 ### Versión: 1.0
 
 
