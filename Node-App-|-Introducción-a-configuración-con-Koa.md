@@ -20,7 +20,7 @@ El código de ejemplo se encuentra en la dirección Material/carrito de este rep
 Nuestro entorno de desarrollo (Node) tiene a su disposición una serie de *frameworks* para facilitar y manejar gran parte de la infraestructura del servidor. Tal vez, sea familiar el nombre *Express.js*.
 En esta ocación se trabajará con un *framework* similiar: Koa, desarrollado por el mismo equipo de *Express* con el objetivo de crear un marco más liviano, rápido y robusto para el desarrollo web.
 
-### ¿Por qué Koa? :thinking_face: 
+### ¿Por qué Koa? 🤔 
 Koa aún no es un marco de desarrollo tan grande como Express, pero sin duda nos ofrece toda la confianza debido a que fueron desarrollados por el mismo equipo. Además de eso, Koa ofrece una serie de ventajas:
 * Es muy liviano.
 * Mejora la robustes e interoperabilidad (comunicación entre sistemas)
