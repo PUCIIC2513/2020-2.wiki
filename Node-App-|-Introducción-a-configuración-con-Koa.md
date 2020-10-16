@@ -18,22 +18,22 @@ El código de ejemplo se encuentra en la dirección Material/carrito de este rep
 ### Contexto 📖 
 
 Nuestro entorno de desarrollo (Node) tiene a su disposición una serie de *frameworks* para facilitar y manejar gran parte de la infraestructura del servidor. Tal vez, sea familiar el nombre *Express.js*.
-En esta ocación se trabajará con un *framework* similiar: Koa, desarrollado por el mismo equipo de *Express* con el objetivo de crear un marco más liviano, rápido y robusto para el desarrollo web.
+En esta ocasión se trabajará con un *framework* similar: Koa, desarrollado por el mismo equipo de *Express* con el objetivo de crear un marco más liviano, rápido y robusto para el desarrollo web.
 
-### ¿Por qué Koa? 🤔 
+### ¿Por qué Koa? :thinking: 
 Koa aún no es un marco de desarrollo tan grande como Express, pero sin duda nos ofrece toda la confianza debido a que fueron desarrollados por el mismo equipo. Además de eso, Koa ofrece una serie de ventajas:
 * Es muy liviano.
-* Mejora la robustes e interoperabilidad (comunicación entre sistemas)
+* Mejora la robustez e interoperabilidad (comunicación entre sistemas)
 * Mejora la experiencia de usuario y manejo de errores.
 * Las funciones *async* incluidas son mucho más legibles.
 * Ya no hay llamadas a *callbacks* para el control de flujo.
 
-En general nos ofrece excelentes caracteristicas para comenzar desarrollando en Node y crear aplicaciones "sencillas".
+En general nos ofrece excelentes características para comenzar desarrollando en Node y crear aplicaciones "sencillas".
 
 > Fuente: [https://nodesource.com/blog/Express-Koa-Hapi](https://nodesource.com/blog/Express-Koa-Hapi)
 
 ### Instalación :arrow_down: 
-La intalación de Koa es muy simple utilizando NVM, por supuesto que necesita la instalación previa de Node desde la versión 7.6.0, dibido al uso de funciones `async`.
+La instalación de Koa es muy simple utilizando NVM, por supuesto que necesita la instalación previa de Node desde la versión 7.6.0, debido al uso de funciones `async`.
 
 Un ejemplo de instalación:
 ```bash=
@@ -75,6 +75,8 @@ Y ejecutamos la aplicación mediante:
 node hello-world.js
 ```
 ¡Ya podemos ver nuestra app en `http://localhost:3000`! :raised_hands: 
+
+ 
 
 ### Enlaces útiles :chains:
 En los siguientes enlaces, algunos referenciados en el video, pueden encontrar información sobre lo expuesto y más.
