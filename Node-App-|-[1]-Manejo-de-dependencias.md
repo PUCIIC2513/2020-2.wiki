@@ -1,5 +1,5 @@
 # Tema: Node App - Manejos de dependencias :books:
-### Versión: 1.0
+### Versión: 1.1
 
 Por **Ian Basly** (igbasly@uc.cl) | **Benjamín Domínguez** (bidominguez@uc.cl)
 
