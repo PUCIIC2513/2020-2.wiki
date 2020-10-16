@@ -1,7 +1,13 @@
-# Cápsula: Node App - Manejos de dependencias :books:
+## Tema: Node App - Manejos de dependencias :books:
+### Versión: 1.0
+
 Por **Ian Basly** (igbasly@uc.cl) | **Benjamín Domínguez** (bidominguez@uc.cl) \
-[(Link al video con explicaciones y ejemplos)](https://drive.google.com/file/d/1-X-xA0JYTMRTpPNH8GCB_OLUkEjdwL5B/view?usp=sharing) \
-[(Link al commit con el código de ejemplo del video)](https://github.com/PUCIIC2513/2020-2/tree/edf043e593eab1469d7aef1ed3c7d515dfa353d5/Material/carrito)
+
+## Video
+La cápsula contempla un video con explicaciones y ejemplos, disponible en [este enlace](https://drive.google.com/file/d/1-X-xA0JYTMRTpPNH8GCB_OLUkEjdwL5B/view?usp=sharing)
+
+## Código de ejemplo
+El código de ejemplo se encuentra en la dirección Material/carrito de este repositorio. Este es el [enlace al último commit del video](https://github.com/PUCIIC2513/2020-2/tree/edf043e593eab1469d7aef1ed3c7d515dfa353d5/Material/carrito)
 
 ## Manejo de Versiones de NodeJS (NVM)
 Al momento de instalar Node en nuestro computador, podemos optar por instalarlo directamente o mediante un manejador de versiones. Si eligiéramos instalarlo directamente solo tendríamos una versión única del *framework*, lo cual se puede volver complejo a medida que comenzamos a trabajar con diferentes proyectos.
