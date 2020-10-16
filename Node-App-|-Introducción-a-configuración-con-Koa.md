@@ -15,7 +15,8 @@ El código de ejemplo se encuentra en la dirección Material/carrito de este rep
 * Demostración de Koa-Session
 
 ### Contexto
-Contexto sobre el _framework_ Koa pendiente.
+Según el sitio oficial de Koa:
+> Koa es un nuevo _framework_ web diseñado por el equipo detrás de _Express_, que apunta a ser más pequeño, más expresivo, y de fundación más robusta para aplicaciones web y APIs. Al gestionar las funciones _async_, Koa te permite olvidar _callbacks_ y ampliar significativamente el manejo de errores. Koa no hace _bundle_ de ningún _middleware_ dentro de su _core_, y provee una colección de métodos elegantes para hacer rápida y entretenida la escritura de servidores.
 
 ### Enlaces útiles
 En los siguientes enlaces, algunos referenciados en el video, pueden encontrar información sobre lo expuesto y más.
