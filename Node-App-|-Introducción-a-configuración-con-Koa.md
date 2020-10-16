@@ -2,7 +2,7 @@
 
 ### Versión: 1.0
 
-Por **Benjamín Domínguez** (bidominguez@uc.cl)
+Por **Benjamín Domínguez** (bidominguez@uc.cl) | **Ian Basly** (igbasly@uc.cl)
 
 ### Video 🖼️ 
 La cápsula contempla un video con explicaciones y ejemplos, disponible en [este enlace](https://drive.google.com/file/d/1-Ot03f7XDVR_OCkY4C3z6OtZFfanZF7T/view?usp=sharing)
