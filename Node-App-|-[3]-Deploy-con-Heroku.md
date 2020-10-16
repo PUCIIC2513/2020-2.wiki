@@ -1,6 +1,7 @@
 # Tema: Deploy de Node App con Heroku
 
 Por **Nicolás Navarro** (nbnavarro@uc.cl)
+### Versión: 1.0
 
 ### Video
 La cápsula contempla un video con explicaciones y ejemplificación de la cápsula, disponible en [este enlace](https://www.loom.com/share/dbcf4a44e1094badae66f0c977536f8a)
