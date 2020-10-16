@@ -1,6 +1,6 @@
 # Cápsula: Node App - Manejos de dependencias :books:
-Por **Ian Basly** (igbasly@uc.cl) | **Benjamín Domínguez** (bidominguez@uc.cl)
-[(Link al video con explicaciones y ejemplos)](https://drive.google.com/file/d/1-X-xA0JYTMRTpPNH8GCB_OLUkEjdwL5B/view?usp=sharing)
+Por **Ian Basly** (igbasly@uc.cl) | **Benjamín Domínguez** (bidominguez@uc.cl) \
+[(Link al video con explicaciones y ejemplos)](https://drive.google.com/file/d/1-X-xA0JYTMRTpPNH8GCB_OLUkEjdwL5B/view?usp=sharing) \
 [(Link al commit con el código de ejemplo del video)](https://github.com/PUCIIC2513/2020-2/tree/edf043e593eab1469d7aef1ed3c7d515dfa353d5/Material/carrito)
 
 ## Manejo de Versiones de NodeJS (NVM)
