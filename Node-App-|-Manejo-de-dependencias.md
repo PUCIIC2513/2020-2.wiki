@@ -1,12 +1,12 @@
-## Tema: Node App - Manejos de dependencias :books:
+# Tema: Node App - Manejos de dependencias :books:
 ### Versión: 1.0
 
-Por **Ian Basly** (igbasly@uc.cl) | **Benjamín Domínguez** (bidominguez@uc.cl) \
+Por **Ian Basly** (igbasly@uc.cl) | **Benjamín Domínguez** (bidominguez@uc.cl)
 
-## Video
+### Video
 La cápsula contempla un video con explicaciones y ejemplos, disponible en [este enlace](https://drive.google.com/file/d/1-X-xA0JYTMRTpPNH8GCB_OLUkEjdwL5B/view?usp=sharing)
 
-## Código de ejemplo
+### Código de ejemplo
 El código de ejemplo se encuentra en la dirección Material/carrito de este repositorio. Este es el [enlace al último commit del video](https://github.com/PUCIIC2513/2020-2/tree/edf043e593eab1469d7aef1ed3c7d515dfa353d5/Material/carrito)
 
 ## Manejo de Versiones de NodeJS (NVM)
