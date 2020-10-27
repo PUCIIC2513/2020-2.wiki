@@ -19,7 +19,13 @@ Hola! En esta capsula se les enseña lo básico para la creación de modelos, as
 - npm install --save sequelize
 - npm install pg --save
 - npx sequelize init
+
+Para hacer todo con yarn:
 - yarn install
+- yarn add sequelize
+- yarn add sequelize-cli
+- npx sequelize init o npx sequelize-cli init
+- yarn add pg
 - yarn sequelize db:create (db:drop para bajar la base de datos)
 
 ### Crear modelos
