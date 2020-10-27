@@ -1,5 +1,5 @@
 # Tema: Node App - Datos: migraciones, modelos y semillas con Sequelize
-### Versión: 1.0
+### Versión: 1.1
 
 Por **Camila Chávez** (cschavez@uc.cl)
 
@@ -16,6 +16,7 @@ Hola! En esta capsula se les enseña lo básico para la creación de modelos, as
 ## Comandos utilizados
 
 ### Setear sequelize y base de datos
+Con npm (usado en video):
 - npm install --save sequelize
 - npm install pg --save
 - npx sequelize init
