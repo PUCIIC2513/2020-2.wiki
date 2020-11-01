@@ -4,6 +4,10 @@
 
 Por **Luciano Davico** (lldavico@uc.cl)
 
+**Video deployment S3**: [aquí](https://drive.google.com/file/d/1ipLYhNfIKP-FVt4m3dZDgnlPWvvxhCN1/view?usp=sharing)
+
+**Video deployment Vercel**: [aquí](https://drive.google.com/file/d/1AvA89LWVO4ItJvYeWgFSxrlpu_-3iCn3/view?usp=sharing)
+
 #### Objetivo
 
 El objetivo de esta cápsula es mostrar una forma de desplegar los archivos estáticos de sus aplicaciones, ya sean archivos HTML, CSS o JS, en un servidor que esté corriendo en la nube, con una URL asignada. De esta manera, cualquier usuario puede acceder al frontend de su aplicación remotamente y utilizar esta. En esta cápsula se hará uso de *S3*, el cual es un servicio de AWS de almacenamiento en la nube, y alternativamente, *Vercel*, la cual es una plataforma para servir contenido estático.
